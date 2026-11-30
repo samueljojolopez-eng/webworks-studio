@@ -3,8 +3,8 @@
 **WebWorks Studio**  
 **Week 13: Kick Off the Client Project — Discovery & Planning**
 
-**Student:** [Your Name]  
-**Date:** [Date]
+**Student:** Samuel JoJo Lopez  
+**Date:** 11-30-26
 
 > Complete this document using evidence from the supplied client brief, personas, approved content, and course requirements. Do not invent missing client facts.
 
@@ -21,7 +21,7 @@ In approximately 100–150 words, summarize:
 - who the site serves;
 - the central problem WebWorks Studio needs to solve.
 
-[Write your summary here.]
+Hill Country Coffee is a small texas coffee spot that valuses its customers however wants to draw in more through the website or mobile application. The website is needed because with the growing younger audience, they would like to analize what the options, items, serveses, or atmospheare the shop has without going to the store phisicaly. The site will be intended to serve coffee lovers or people who plan on hanging out with friends. The main problem that we (WebWorks Studio) plans to solve is modernizing the website and add new functions that can help draw others in and addresss the common conserns from the current persona examples.
 
 ---
 
@@ -29,33 +29,36 @@ In approximately 100–150 words, summarize:
 
 Identify the three most important business goals.
 
-## Goal 1 — Highest Priority
+## Goal 1 — Modernize code
 
 **Goal:**  
-[Write the outcome.]
+Update the code so that we can add on new code more efficiently
 
 **Why it matters:**  
-[Explain.]
+Allows future adjustments to happen faster and better
 
 **Evidence from the brief:**  
-[Identify the supporting client information.]
+-quote from brief-
+The company wants its website to reflect the relaxed, welcoming character of a Hill Country coffee shop while making practical customer information easy to find.
 
-## Goal 2
+The current web presence has grown inconsistently over time. Important information is difficult to scan on a phone, visual presentation is inconsistent, and customers sometimes have trouble finding basic information quickly.
 
-**Goal:**  
-
-**Why it matters:**  
-
-**Evidence:**  
-
-## Goal 3
+## Goal 2- add functions that are needed
 
 **Goal:**  
-
+essentialy add functions such as zoom or text enhance feitures and similar helpful functions
 **Why it matters:**  
-
+some of the personas would like this function or similar options
 **Evidence:**  
+personas 2 and 3 express that its needed
+## Goal 3- move needed information or add information
 
+**Goal:**  
+add or move needed info to where its more accessable for people visiting the site
+**Why it matters:**  
+it matters because it provides needed info such as opening/closing times front and center, aswell as what services they offer.
+**Evidence:**  
+persona 3 and the quoted text from goal 1
 ---
 
 # 3. Target Users & User Needs
@@ -63,40 +66,40 @@ Identify the three most important business goals.
 ## Maya — Mobile Regular
 
 **Context:**  
-[Briefly summarize relevant context.]
+lives near and is regular
 
 **Primary goal:**  
-
+update text and information being available
 **Important information/tasks:**  
-
+cleare up text and limit promo matirial.
 **Likely friction:**  
-
+text size or clerity
 **Design/accessibility implication:**  
-
+text enhancement
 ## Daniel — Hill Country Visitor
 
 **Context:**  
-
+just visiting
 **Primary goal:**  
-
+attract him so he can come more often
 **Important information/tasks:**  
-
+provide needed info 
 **Likely friction:**  
-
+hiden info
 **Design/accessibility implication:**  
-
+provide needed info
 ## Renee — Deliberate Planner
 
 **Context:**  
-
+likes to hange with friends, prefers to know all info
 **Primary goal:**  
-
+wants a nice hang out spot that is sutable for all friends
 **Important information/tasks:**  
-
+wants all the info that we can provide
 **Likely friction:**  
-
+unable to read text
 **Design/accessibility implication:**  
-
+better text layout and more available information
 ---
 
 # 4. User-Need Statements
@@ -107,15 +110,15 @@ Use:
 
 ## Maya
 
-[Write the statement.]
+Maya needs a way to see all the new items or products, so that she can know if theres a new (insert promo or item) that she can try when she gos back.
 
 ## Daniel
 
-[Write the statement.]
+Daniel wants to know if this is a good place to viset more often or go out of his way to visit
 
 ## Renee
 
-[Write the statement.]
+wants to have more hangouts and make sure everyone has a good time.
 
 ---
 
@@ -161,12 +164,12 @@ Briefly explain the major content groups you identified and why related informat
 
 Write testable statements beginning with **The site must...**
 
-1. The site must...
-2. The site must...
-3. The site must...
-4. The site must...
-5. The site must...
-6. The site must...
+1. The site must have a updated code layout for future development
+2. The site must have clear text and easy layout
+3. The site must provide all neccisary information
+4. The site must keep the welcoming vibe without discarding first timers
+5. The site must be simple yet have all nessisary items
+6. The site must list all items new or otherwise without forcing too much promo matirial
 
 Add additional requirements only when they are supported by the project.
 
@@ -212,11 +215,11 @@ At minimum, address:
 
 ## Interactive Components / Forms
 
-[Requirement, or explain if not currently in MVP.]
+[Requirement.]
 
 ## Accessibility QA
 
-[How will accessibility be checked before final delivery?]
+i will have real people judge the sites integrety.
 
 ---
 
@@ -224,15 +227,15 @@ At minimum, address:
 
 List the smallest responsible final site that meets priority goals.
 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
-- [ ] 
+- [accesable info ] 
+- [clear text ] 
+- [clear layout ] 
+- [updated code ] 
+- [simple design ] 
 
 Explain briefly why this scope is achievable and sufficient:
 
-[Write your explanation.]
+it helps solve the common concirnes, and is simple. therefor this can be compleated in a timely matter
 
 ---
 
@@ -269,11 +272,11 @@ You may use an indented text sitemap, a simple diagram, or another clear format 
 
 ```text
 Home
-├── [Page]
-├── [Page]
-│   ├── [Child page, if needed]
-│   └── [Child page, if needed]
-└── [Page]
+├── [Page- has basic info such as open/close times and location]
+├── several[items with list with ingrediants]
+│   ├── [Child page, wich includes alergy alternitives and costomizable oprions]
+│   └── [Child page, if needed, would include list of similar or frequently orderd items]
+└── [Page- includes other info such as reason for buisiness and the atmosphear provided ]
 ```
 
 ## Information Architecture Rationale
@@ -302,7 +305,7 @@ Choose technologies based on project needs.
 
 ## JavaScript
 
-**Needed?** Yes / No / Limited
+**Needed?** Yes 
 
 **Planned use:**  
 
