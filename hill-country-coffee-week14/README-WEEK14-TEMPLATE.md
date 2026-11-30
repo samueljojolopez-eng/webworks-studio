@@ -18,10 +18,10 @@ Hill Country Coffee is a small-batch coffee roaster based in Fredericksburg, Tex
 ## Live Development Site
 
 **GitHub Pages URL:**  
-[Paste the live development-site URL here.]
+[https://samueljojolopez-eng.github.io/webworks-studio/hill-country-coffee-week14/index.html]
 
 Test this URL before submitting.
-
+It works :)
 ---
 
 ## MVP Production Status
@@ -37,12 +37,8 @@ Update this section using your Week 13 MVP.
 
 ### In Progress
 
-- [ ] Insert final compressed photography assets into `images/` directory (`hero-roast.jpg`, `roast-pecan.jpg`, `roast-pedernales.jpg`, `roast-sunrise.jpg`)
-- [ ] Deploy and verify live GitHub Pages URL
 
 ### Known Issues / Dependencies
-
-- [ ] Image elements currently reference local file paths in `images/` that require final image assets before launch.
 
 ### Intentionally Deferred / Out of Scope
 
@@ -108,5 +104,5 @@ Before submitting:
 - [x] Major accessibility requirements are implemented.
 - [ ] I used multiple meaningful Git commits.
 - [ ] Backlog status is current.
-- [ ] The published GitHub Pages site works.
+- [] The published GitHub Pages site works.
 - [x] Known issues are documented above.
